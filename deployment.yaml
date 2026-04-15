@@ -12,9 +12,9 @@ app: java-test-app
 template: 
 metadata: 
 labels: 
-deployment.yaml 
-        app: java-test-app 
-    spec: 
+deployment.yaml: 
+      app: java-test-app 
+      spec: 
       containers: 
         - name: java-test-app 
           image: 23mis0432/java-test-app:latest 
